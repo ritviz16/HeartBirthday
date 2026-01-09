@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music/music.mp3" loop></audio>
+
+<!-- LOCK SCREEN -->
+<div class="screen active" id="lockScreen" style="background-image: url('images/lock.jpg')">
+  <div class="lock-box">
+    <h2>Enter Password 🔐</h2>
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="checkPassword()">Unlock ❤️</button>
+    <p id="error">Wrong password 😢</p>
+  </div>
+</div>
+
+<!-- SCREEN 1 -->
+<div class="screen" id="screen1" style="background-image: url('images/bg1.jpg')">
+  <img src="images/heart.png" class="heart" onclick="goToScreen(2)">
+  <h2>Tap the heart ❤️</h2>
+</div>
+
+<!-- SCREEN 2 -->
+<div class="screen" id="screen2" style="background-image: url('images/bg2.jpg')">
+  <h1>Hello Madam Jii 💖</h1>
+  <p>I want to ask you something...</p>
+  <button onclick="goToScreen(3)">👇 Click Here 👇</button>
+</div>
+
+<!-- SCREEN 3 -->
+<div class="screen" id="screen3" style="background-image: url('images/bg3.jpg')">
+  <div class="message">
+    <p>
+      Hyy bachaa 🤍<br><br>
+      Mujhe pata hai humari baatein shuru hue  
+      abhi zyada waqt nahi hua,<br><br>
+      lekin sach bataun…  
+      aapse baat karke jo sukoon milta hai na,  
+      woh lafzon mein samjhaana mushkil hai 💫<br><br>
+      Aapki hasi, aapka gussa, aapka care karna —  
+      sab kuch dil ke bohot kareeb aa gaya hai ❤️<br><br>
+      Kya aap meri zindagi ka  
+      sabse khoobsurat hissa banogi? 🥺❤️
+    </p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
